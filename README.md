@@ -137,8 +137,5 @@ Real calendars depend on GitHub's public contribution page. A static preview ser
 
 Run the tests and production build before opening a pull request. For gameplay changes, include a reproducible course and the expected result.
 
-[Hemant Sharma](https://github.com/hemantshrmagithb) adapted Sky Git Fall from [Git Fall](https://github.com/Sammy949/gitfall) by [Samuel Urah Yahaya](https://samuelyahaya.com).
-
-No project-wide license is specified. The bundled fonts have separate SIL Open Font License 1.1 notices for [Dela Gothic One](./public/fonts/display-LICENSE.txt) and [Gabarito](./public/fonts/text-LICENSE.txt).
 
 </details>
